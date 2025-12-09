@@ -1,6 +1,6 @@
 import Rectangle
 import Circle
-
+import Triangle
 
 def main():
     cont = "y"
@@ -16,7 +16,7 @@ def main():
         elif choice == 2:
             Circle.main()
         elif choice == 3:
-            pass
+            Triangle.main()
 
         cont = input("Do you want to continue? (y/n): ")
 
